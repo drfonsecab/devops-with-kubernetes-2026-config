@@ -6,13 +6,13 @@ resources:
 images:
 - name: PROJECT/BROADCASTER
   newName: drfonsecab2808/dwk-broadcaster
-  newTag: 1494d112d9e5ce5cf350d980c2a58cae0e7ec295
+  newTag: 51e1770dc7e5699ca969d752b825f33056e9057c
 - name: PROJECT/TODO_APP
   newName: drfonsecab2808/dwk-todo-app
-  newTag: 1494d112d9e5ce5cf350d980c2a58cae0e7ec295
+  newTag: 51e1770dc7e5699ca969d752b825f33056e9057c
 - name: PROJECT/TODO_BACKEND
   newName: drfonsecab2808/dwk-todo-backend
-  newTag: 1494d112d9e5ce5cf350d980c2a58cae0e7ec295
+  newTag: 51e1770dc7e5699ca969d752b825f33056e9057c
 patches:
 - patch: |-
     apiVersion: v1
