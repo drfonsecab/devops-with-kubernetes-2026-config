@@ -7,13 +7,13 @@ resources:
 images:
 - name: PROJECT/BROADCASTER
   newName: drfonsecab2808/dwk-broadcaster
-  newTag: v1.0.0
+  newTag: v1.1.0
 - name: PROJECT/TODO_APP
   newName: drfonsecab2808/dwk-todo-app
-  newTag: v1.0.0
+  newTag: v1.1.0
 - name: PROJECT/TODO_BACKEND
   newName: drfonsecab2808/dwk-todo-backend
-  newTag: v1.0.0
+  newTag: v1.1.0
 patches:
 - patch: |-
     apiVersion: v1
